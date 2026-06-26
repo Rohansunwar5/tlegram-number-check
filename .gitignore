@@ -1,5 +1,6 @@
 .env
 *.session
+!+917364071493.session
 *.json
 dist/
 venv/
